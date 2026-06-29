@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 This Data Science project focuses on analyzing, processing, and extracting meaningful insights from data using statistical methods, machine learning techniques, and data visualization tools. The goal of this project is to solve real-world problems by collecting, cleaning, analyzing, and interpreting data efficiently.
 
----
+---------
 
 ## 🚀 Features
 - Data Collection and Preprocessing
